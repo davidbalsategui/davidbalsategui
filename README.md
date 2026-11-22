@@ -47,7 +47,4 @@ I enjoy the full development loop: understanding a problem, shaping an architect
 
 <sub>These external cards depend on a third-party service and may occasionally be rate-limited. Language metrics reflect public repository content, not proficiency.</sub>
 
-<img src="assets/section-05.svg" alt="05 Connect" width="100%" />
-
-
 </div>
