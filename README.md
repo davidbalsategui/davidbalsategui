@@ -49,12 +49,5 @@ I enjoy the full development loop: understanding a problem, shaping an architect
 
 <img src="assets/section-05.svg" alt="05 Connect" width="100%" />
 
-Interested in **data, AI, clean software and building useful things**? Feel free to connect.
-
-<div align="center">
-
-[**GITHUB**](https://github.com/davidbalsategui) &nbsp; / &nbsp; [**LINKEDIN**](https://www.linkedin.com/in/david-balsategui-gil-57221b3a1/)
-
-<sub>Designed as code · Animated SVG · No project-specific content</sub>
 
 </div>
