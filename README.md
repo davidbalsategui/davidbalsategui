@@ -227,45 +227,6 @@ Bilbao, Spain · Second-year student
 
 <img src="assets/signature/section-05.png" width="100%" alt="05 / Principles" />
 
-### Development Philosophy
-
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "David Balsategui Gil"
-        self.university = "University of Deusto"
-        self.degree = "Data Science & Artificial Intelligence"
-
-        self.languages = [
-            "Python",
-            "Java",
-            "R",
-            "SQL"
-        ]
-
-        self.interests = [
-            "Machine Learning",
-            "Software Engineering",
-            "Statistical Research",
-            "Artificial Intelligence"
-        ]
-
-        self.values = [
-            "Analytical Thinking",
-            "Teamwork",
-            "Curiosity",
-            "Continuous Learning",
-            "Clean Code"
-        ]
-
-    def develop(self):
-        return "Design. Build. Test. Refine."
-
-
-david = Developer()
-```
-
 ### My Workflow
 
 | 01 — Design | 02 — Build | 03 — Test | 04 — Refine |
