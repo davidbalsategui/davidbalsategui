@@ -11,10 +11,10 @@ I'm David Balsategui Gil, a second-year student in Bilbao. My projects combine s
 
 ## AgencyOS
 
-<a href="assets/motion/agencyos.mp4"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/agencyos-still.png">
   <img src="assets/motion/agencyos.webp" width="100%" alt="Screen recording of the AgencyOS virtual office: eight pixel art agents work at their desks, walk around and pick up tasks.">
-</picture></a>
+</picture>
 
 A local agency for building business websites. Eight AI agents share a task core on SQLite, and this pixel art office shows what each one is doing. It also includes a command line tool and an Astro website generator.
 
