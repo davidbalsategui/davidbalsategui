@@ -1,6 +1,4 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/motion/hero-dark-still.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/hero-light-still.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/motion/hero-dark.webp">
   <img src="assets/motion/hero-light.webp" width="100%" alt="About two thousand coloured dots spell David Balsategui, then rearrange into a bell curve, a linear regression and five clusters.">
 </picture>
@@ -12,7 +10,6 @@ I'm David Balsategui Gil, a second-year student in Bilbao. My projects combine s
 ## AgencyOS
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/agencyos-still.png">
   <img src="assets/motion/agencyos.webp" width="100%" alt="Screen recording of the AgencyOS virtual office: eight pixel art agents work at their desks, walk around and pick up tasks.">
 </picture>
 
@@ -23,8 +20,6 @@ The recording is the real dashboard running its built-in simulation with sample 
 ## DeustoMurder
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/motion/deustomurder-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/deustomurder-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/motion/deustomurder-dark.svg">
   <img src="assets/motion/deustomurder-light.svg" width="100%" alt="A magnifying lens sweeps across scattered dots and reveals a fingerprint.">
 </picture>
@@ -34,8 +29,6 @@ A multiplayer detective game built as a team in Java. It has client-server commu
 ## FitSync Manager
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/motion/fitsync-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/fitsync-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/motion/fitsync-dark.svg">
   <img src="assets/motion/fitsync-light.svg" width="100%" alt="Five linked tables, members, bookings, trainers, memberships and payments, pass rows to each other.">
 </picture>
@@ -45,8 +38,6 @@ An academic database for sports centres, designed as a relational model in MySQL
 ## JARVIS
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/motion/jarvis-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/jarvis-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/motion/jarvis-dark.svg">
   <img src="assets/motion/jarvis-light.svg" width="100%" alt="Signals travel through the layers of a neural network.">
 </picture>
